@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/解决方案项/">
+    <File Path="readme.md" />
+  </Folder>
+  <Project Path="nba_games.vcxproj" Id="50576f92-db4b-4d73-bb85-7eb0948f0b3c" />
+</Solution>
